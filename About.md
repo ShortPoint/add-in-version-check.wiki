@@ -1,0 +1,1 @@
+If you have a bulk of SharePoint sites, it becomes difficult to check which ShortPoint version is installed on each site ( /site collection / subsite). This is why we have created a PowerShell script which will generate a report with site URL and ShortPoint version in CSV format.
