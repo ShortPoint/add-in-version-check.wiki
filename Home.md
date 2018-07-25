@@ -1,1 +1,1 @@
-Welcome to the add-in-version-check wiki!
+PowerShell: Get report of ShortPoint Add-In version in your SharePoint Online tenant
